@@ -14,4 +14,4 @@ This is a simple calculator project written in Python.
    python CALCULATOR.py
 
 ## Author
-Ravishankar
+Ravishankar Kumar
